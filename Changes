@@ -2,6 +2,9 @@ Revision history for Perl extension HTML::TreeBuilder::LibXML
 
 {{$NEXT}}
 
+    - CI: test on GitHub Actions with Perl 5.44 and 5.42, SHA-pinned actions
+      (no code changes)
+
 0.28 2024-06-20T08:17:27Z
 
     - Same code as 0.27 - republishing to force CPAN reindexing
