@@ -47,7 +47,7 @@
             "LWP::UserAgent" : "6",
             "URI" : "0",
             "XML::LibXML" : "1.7",
-            "perl" : "5.008001"
+            "perl" : "5.024"
          }
       },
       "test" : {
