@@ -2,6 +2,8 @@ Revision history for Perl extension HTML::TreeBuilder::LibXML
 
 {{$NEXT}}
 
+    - as_HTML no longer escapes <, > and & inside <script> and <style> #14
+      https://github.com/tokuhirom/HTML-TreeBuilder-LibXML/issues/14
     - CI: test on GitHub Actions with Perl 5.44 and 5.42, SHA-pinned actions
       (no code changes)
 
