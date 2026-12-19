@@ -4,13 +4,13 @@
       "Tokuhiro Matsuno <tokuhirom@gmail.com>"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.1.23, CPAN::Meta::Converter version 2.150010",
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
       "perl_5"
    ],
    "meta-spec" : {
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
-      "version" : 2
+      "version" : "2"
    },
    "name" : "HTML-TreeBuilder-LibXML",
    "no_index" : {
@@ -69,10 +69,12 @@
          "web" : "https://github.com/tokuhirom/HTML-TreeBuilder-LibXML"
       }
    },
-   "version" : "0.28",
+   "version" : "0.29",
    "x_contributors" : [
       "Carlos Fernando Avila Gratz <cafe01@gmail.com>",
       "Carlos Fernando Avila Gratz <cafe@q1software.com>",
+      "Claude <noreply@anthropic.com>",
+      "Dave Cross <dave@perlhacks.com>",
       "Emmanuel Seyman <emmanuel@seyman.fr>",
       "John SJ Anderson <johna@farematrix.com>",
       "Masahiro Chiba <nihen@megabbs.com>",
